@@ -1,6 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Saad Zafar — cybersecurity, AI and software development" /></p>
-
-<p align="center"><img alt="Cybersecurity" src="https://img.shields.io/badge/Cybersecurity-087f64?style=flat-square" /> <img alt="AI and Python" src="https://img.shields.io/badge/AI%20%26%20Python-163847?style=flat-square" /> <img alt="Web and Software" src="https://img.shields.io/badge/Web%20%26%20Software-b3303e?style=flat-square" /></p>
+<p align="center"><img src="assets/profile-cover.jpg" width="100%" alt="Saad Zafar | Cybersecurity, AI, and software development" /></p>
 
 ## Hey, I'm Saad.
 
@@ -8,7 +6,17 @@ I work across cybersecurity, AI, and software development. My interests include 
 
 My portfolio brings together practical security learning, Python and Django projects, a website I built independently, and an event website I helped deliver as IT Lead.
 
-[LinkedIn](https://www.linkedin.com/in/saad-zafar-b67101392/) · [Cybersecurity labs](https://github.com/Saad-Zafar1/dvwa-security-labs) · [Public repositories](https://github.com/Saad-Zafar1?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/saad-zafar-b67101392/) · [Public repositories](https://github.com/Saad-Zafar1?tab=repositories)
+
+## Featured project
+
+### [Input Capture Detection Lab](https://github.com/Saad-Zafar1/input-capture-detection-lab)
+
+An offline Python lab for investigating possible keylogging. It correlates simulated input access, file writes, and outbound connections from the same process, then shows the timestamped evidence behind each alert.
+
+The default demo reports **2 findings from 14 synthetic events**. All **7 regression tests** passed from a fresh public clone.
+
+[Source and run instructions](https://github.com/Saad-Zafar1/input-capture-detection-lab#run-the-lab) · [Demo screenshots](https://github.com/Saad-Zafar1/input-capture-detection-lab#demo-results) · [Verification transcript](https://github.com/Saad-Zafar1/input-capture-detection-lab/blob/main/docs/verification.txt)
 
 ## Cybersecurity projects & practical labs
 
@@ -18,7 +26,7 @@ My portfolio brings together practical security learning, Python and Django proj
 | **Educational Keylogger** | Built a keylogger project during my cybersecurity learning. The showcase includes a project overview and defensive analysis of input-capture risks. | [Project showcase](https://github.com/Saad-Zafar1/keylogger-security-study) |
 | **DNS Reconnaissance Case Study** | Investigated DNS A records for `example.com` and explained the result in a public cybersecurity post. Includes the original lookup screenshot. | [Evidence and analysis](https://github.com/Saad-Zafar1/dns-reconnaissance-notes) |
 
-The security repositories contain portfolio documentation and learning notes. The keylogger implementation source is not included.
+The keylogger entry documents my original learning project and what it taught me about input-capture risks.
 
 ## Tools & focus
 
